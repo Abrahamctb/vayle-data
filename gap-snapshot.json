@@ -1,6 +1,6 @@
 {
- "snapshot_at": "2026-12-31T08:35:21.000Z",
- "block": 150375316,
+ "snapshot_at": "2026-12-31T09:35:22.000Z",
+ "block": 150402552,
  "chain_id": 4663,
  "rpc": "https://rpc.mainnet.chain.robinhood.com",
  "multiplier_policy": "uiMultiplier is read and reported but NOT applied: Chainlink's feed and the pool both price ONE TOKEN. Non-1.0 or pending multipliers are flagged.",
@@ -11,9 +11,9 @@
    "token": "0x4a0E65A3EcceC6dBe60AE065F2e7bb85Fae35eEa",
    "feed": "0xB265810950ba6c5C0Ff821c9963014a56fD8Bffb",
    "flags": [],
-   "chainlink_price_usd": 151.8528911,
-   "chainlink_updated_at": "2026-12-31T02:11:26.000Z",
-   "feed_age_minutes": 383.9,
+   "chainlink_price_usd": 151.005,
+   "chainlink_updated_at": "2026-12-31T09:19:34.000Z",
+   "feed_age_minutes": 15.8,
    "ui_multiplier": 1,
    "main_pool": {
     "pool_id": "0xcb6ffbcc84359535c2cc0a5688c0a76520ea6e0a4820fddd3ac8d7880e576370",
@@ -29,12 +29,12 @@
     "pool_price_usd": 150.44006267836266,
     "pool_price_in_quote": 150.44400882471413,
     "quote_price_usd": 0.99997377,
-    "gap_bps": -93.0392837043146,
+    "gap_bps": -37.41182885582137,
     "virtual_in_range_depth_usd": 4002270.8674316243,
-    "quote_feed_age_minutes": 986.85
+    "quote_feed_age_minutes": 1046.8666666666666
    },
    "pool_price_usd": 150.44006267836266,
-   "gap_bps": -93.04,
+   "gap_bps": -37.41,
    "pool_liquidity": "163155014055801396",
    "other_pools": [
     {
@@ -46,14 +46,14 @@
      "hook": "FablesRWA (verified)",
      "flags": [],
      "pool_liquidity": "16841857742241321",
-     "pool_tick": -226114,
+     "pool_tick": -226137,
      "tvl_usd_at_discovery": 32175.88,
-     "pool_price_usd": 151.53083792080798,
-     "pool_price_in_quote": 151.53481267894455,
+     "pool_price_usd": 151.1855843196621,
+     "pool_price_in_quote": 151.18955002155917,
      "quote_price_usd": 0.99997377,
-     "gap_bps": -21.208234947593365,
-     "virtual_in_range_depth_usd": 414633.900236645,
-     "quote_feed_age_minutes": 986.85
+     "gap_bps": 11.95883047992468,
+     "virtual_in_range_depth_usd": 414161.2720772791,
+     "quote_feed_age_minutes": 1046.8666666666666
     },
     {
      "pool_id": "0x1f5bf0b4df6d26da68a30535727acaf41634443b6421bcecd8ac1d455b2f91d6",
@@ -64,14 +64,14 @@
      "hook": "hook 0xc15b155a",
      "flags": [],
      "pool_liquidity": "15749578641271624",
-     "pool_tick": -226112,
+     "pool_tick": -226138,
      "tvl_usd_at_discovery": 28686.44,
-     "pool_price_usd": 151.56274915089486,
-     "pool_price_in_quote": 151.56672474608496,
+     "pool_price_usd": 151.16661469556684,
+     "pool_price_in_quote": 151.17057989987762,
      "quote_price_usd": 0.99997377,
-     "gap_bps": -19.106778079981794,
-     "virtual_in_range_depth_usd": 387783.63404690323,
-     "quote_feed_age_minutes": 986.85
+     "gap_bps": 10.702605580400638,
+     "virtual_in_range_depth_usd": 387276.53396742675,
+     "quote_feed_age_minutes": 1046.8666666666666
     },
     {
      "pool_id": "0x8567e70dbf639a618ba5eaf9402743452b93ca45c9bf8b97462407f07d7b7448",
@@ -82,14 +82,14 @@
      "hook": "(none)",
      "flags": [],
      "pool_liquidity": "14602295942611684",
-     "pool_tick": -226110,
+     "pool_tick": -226118,
      "tvl_usd_at_discovery": 27402.48,
-     "pool_price_usd": 151.58205749547523,
-     "pool_price_in_quote": 151.5860335971365,
+     "pool_price_usd": 151.47402699369403,
+     "pool_price_in_quote": 151.4780002616409,
      "quote_price_usd": 0.99997377,
-     "gap_bps": -17.83526165112096,
-     "virtual_in_range_depth_usd": 359558.3217047617,
-     "quote_feed_age_minutes": 986.85
+     "gap_bps": 31.06036182206084,
+     "virtual_in_range_depth_usd": 359430.172668552,
+     "quote_feed_age_minutes": 1046.8666666666666
     },
     {
      "pool_id": "0x541942afd092e6c18ccd56bb3d9205f80a2adce77edf260c464c5f9919f37168",
@@ -100,17 +100,17 @@
      "hook": "(none)",
      "flags": [],
      "pool_liquidity": "160838429670159675265",
-     "pool_tick": 23835,
+     "pool_tick": 23786,
      "tvl_usd_at_discovery": 42857.81,
-     "pool_price_usd": 151.20649168917183,
-     "pool_price_in_quote": 0.09223405989620789,
-     "quote_price_usd": 1639.37803301,
-     "gap_bps": -42.567474754398454,
-     "virtual_in_range_depth_usd": 160156.50914048322,
-     "quote_feed_age_minutes": 26.4
+     "pool_price_usd": 151.0078896723661,
+     "pool_price_in_quote": 0.0926855863903705,
+     "quote_price_usd": 1629.2489,
+     "gap_bps": 0.1913626943550977,
+     "virtual_in_range_depth_usd": 159556.07977276776,
+     "quote_feed_age_minutes": 14.383333333333333
     }
    ],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "SPY",
@@ -119,7 +119,7 @@
    "flags": [],
    "chainlink_price_usd": 730.33874405,
    "chainlink_updated_at": "2026-12-30T19:27:56.000Z",
-   "feed_age_minutes": 787.4,
+   "feed_age_minutes": 847.4,
    "ui_multiplier": 1.0039848565635945,
    "multiplier_not_one": true,
    "main_pool": {
@@ -130,19 +130,19 @@
     "fee_setting": "3000",
     "hook": "(none)",
     "flags": [],
-    "pool_liquidity": "605338537675724393",
-    "pool_tick": -210357,
+    "pool_liquidity": "564890244144579973",
+    "pool_tick": -210361,
     "tvl_usd_at_discovery": 1750170.63,
-    "pool_price_usd": 732.452975275548,
-    "pool_price_in_quote": 732.4721880210399,
+    "pool_price_usd": 732.1382828695507,
+    "pool_price_in_quote": 732.1574873604442,
     "quote_price_usd": 0.99997377,
-    "gap_bps": 28.948638460886134,
-    "virtual_in_range_depth_usd": 32765175.374465052,
-    "quote_feed_age_minutes": 986.85
+    "gap_bps": 24.63978303508402,
+    "virtual_in_range_depth_usd": 30569260.46560956,
+    "quote_feed_age_minutes": 1046.8666666666666
    },
-   "pool_price_usd": 732.452975275548,
-   "gap_bps": 28.95,
-   "pool_liquidity": "605338537675724393",
+   "pool_price_usd": 732.1382828695507,
+   "gap_bps": 24.64,
+   "pool_liquidity": "564890244144579973",
    "other_pools": [
     {
      "pool_id": "0xe5923c8a8be481ec89a2ca784a2bbfa4235de6d88f92260fd66b660c4babf907",
@@ -153,14 +153,14 @@
      "hook": "(none)",
      "flags": [],
      "pool_liquidity": "88204853896165435",
-     "pool_tick": -210392,
+     "pool_tick": -210393,
      "tvl_usd_at_discovery": 500259.34,
-     "pool_price_usd": 729.8783518566681,
-     "pool_price_in_quote": 729.8974970680163,
+     "pool_price_usd": 729.83973292419,
+     "pool_price_in_quote": 729.8588771225369,
      "quote_price_usd": 0.99997377,
-     "gap_bps": -6.303817195549115,
-     "virtual_in_range_depth_usd": 4765868.181631612,
-     "quote_feed_age_minutes": 986.85
+     "gap_bps": -6.832598296000852,
+     "virtual_in_range_depth_usd": 4765742.09543127,
+     "quote_feed_age_minutes": 1046.8666666666666
     },
     {
      "pool_id": "0xe1ae6a4c6ccc9f037389a8d50a4f577bde1a9fe01d85d88ecbbd39955ce53288",
@@ -171,14 +171,14 @@
      "hook": "(none)",
      "flags": [],
      "pool_liquidity": "252333672036018017",
-     "pool_tick": -210387,
+     "pool_tick": -210388,
      "tvl_usd_at_discovery": 347759.79,
-     "pool_price_usd": 730.2701251620039,
-     "pool_price_in_quote": 730.2892806498353,
+     "pool_price_usd": 730.1615311244874,
+     "pool_price_in_quote": 730.1806837638226,
      "quote_price_usd": 0.99997377,
-     "gap_bps": -0.9395487854795119,
-     "virtual_in_range_depth_usd": 13637704.460119693,
-     "quote_feed_age_minutes": 986.85
+     "gap_bps": -2.426448370106146,
+     "virtual_in_range_depth_usd": 13636690.432296641,
+     "quote_feed_age_minutes": 1046.8666666666666
     },
     {
      "pool_id": "0x8674c1c5544f3c9563565b5d4bd5916701d90b3559b072acf7cef5b4fc5b8dcd",
@@ -188,15 +188,15 @@
      "fee_setting": "8388608",
      "hook": "FablesRWA (verified)",
      "flags": [],
-     "pool_liquidity": "27122532593039442",
-     "pool_tick": -210385,
+     "pool_liquidity": "27118856910920924",
+     "pool_tick": -210391,
      "tvl_usd_at_discovery": 139363.13,
-     "pool_price_usd": 730.3894793492468,
-     "pool_price_in_quote": 730.4086379678207,
+     "pool_price_usd": 729.9644400166476,
+     "pool_price_in_quote": 729.9835874861474,
      "quote_price_usd": 0.99997377,
-     "gap_bps": 0.6946817440564732,
-     "virtual_in_range_depth_usd": 1465992.65383696,
-     "quote_feed_age_minutes": 986.85
+     "gap_bps": -5.125074308350458,
+     "virtual_in_range_depth_usd": 1465367.4199314755,
+     "quote_feed_age_minutes": 1046.8666666666666
     },
     {
      "pool_id": "0x8493982435e4273028008cd181c84c0d6a548f96792fdb5acddcbb6a8c82d305",
@@ -206,15 +206,15 @@
      "fee_setting": "200",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "65988765528947280404974",
-     "pool_tick": 876,
+     "pool_liquidity": "73099375323468199630383",
+     "pool_tick": 880,
      "tvl_usd_at_discovery": 1093466.85,
-     "pool_price_usd": 729.6506526498705,
-     "pool_price_in_quote": 1.0916088438126232,
+     "pool_price_usd": 729.9339647560454,
+     "pool_price_in_quote": 1.092032698707478,
      "quote_price_usd": 668.41768165,
-     "gap_bps": -9.42153768693317,
-     "virtual_in_range_depth_usd": 92168273.45789361,
-     "quote_feed_age_minutes": 17.6
+     "gap_bps": -5.542350001999208,
+     "virtual_in_range_depth_usd": 102119672.2828174,
+     "quote_feed_age_minutes": 77.61666666666666
     },
     {
      "pool_id": "0x6d0f67069596c7ef9d1ce6981c1b6dbcd9a91b0c5393aebe9dd07c35e412df30",
@@ -224,15 +224,15 @@
      "fee_setting": "250",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "96756541884663432872088",
-     "pool_tick": 9589,
+     "pool_liquidity": "145693507333001828580610",
+     "pool_tick": 9591,
      "tvl_usd_at_discovery": 573301.98,
-     "pool_price_usd": 732.3517654580205,
-     "pool_price_in_quote": 2.6088242379158904,
+     "pool_price_usd": 732.533048648501,
+     "pool_price_in_quote": 2.6094700149912775,
      "quote_price_usd": 280.72100635,
-     "gap_bps": 27.562845657860226,
-     "virtual_in_range_depth_usd": 87742025.60128096,
-     "quote_feed_age_minutes": 92.76666666666667
+     "gap_bps": 30.04502522121192,
+     "virtual_in_range_depth_usd": 132136032.17508033,
+     "quote_feed_age_minutes": 152.78333333333333
     },
     {
      "pool_id": "0xda14bf8a87711e1f30dbe620f2df3fdf371f7503f1a72202d15631f657651ec0",
@@ -242,15 +242,15 @@
      "fee_setting": "250",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "44056490196075439641580",
-     "pool_tick": 16797,
+     "pool_liquidity": "36510820175285160362929",
+     "pool_tick": 16817,
      "tvl_usd_at_discovery": 527034.44,
-     "pool_price_usd": 731.3067939982653,
-     "pool_price_in_quote": 5.363760182586425,
-     "quote_price_usd": 136.34218703,
-     "gap_bps": 13.254807528040914,
-     "virtual_in_range_depth_usd": 27823055.591400128,
-     "quote_feed_age_minutes": 103.73333333333333
+     "pool_price_usd": 729.0572033069403,
+     "pool_price_in_quote": 5.374752530593627,
+     "quote_price_usd": 135.64479465,
+     "gap_bps": -17.547210161041196,
+     "virtual_in_range_depth_usd": 22963281.70046147,
+     "quote_feed_age_minutes": 10.7
     },
     {
      "pool_id": "0xeab0adac76db99a233ed077ca6be7a3f708baee6f98b17df69f7e1a07d1dc2e4",
@@ -260,15 +260,15 @@
      "fee_setting": "350",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "109246533470477159328240",
-     "pool_tick": 7683,
+     "pool_liquidity": "108861559132109928535046",
+     "pool_tick": 7673,
      "tvl_usd_at_discovery": 458139.05,
-     "pool_price_usd": 731.6972800032498,
-     "pool_price_in_quote": 2.156087384833848,
+     "pool_price_usd": 730.9951942463954,
+     "pool_price_in_quote": 2.1540185535223273,
      "quote_price_usd": 339.36346233,
-     "gap_bps": 18.601449865801957,
-     "virtual_in_range_depth_usd": 108876943.92984004,
-     "quote_feed_age_minutes": 884.4166666666666
+     "gap_bps": 8.988297577575844,
+     "virtual_in_range_depth_usd": 108441208.2031424,
+     "quote_feed_age_minutes": 944.4333333333333
     },
     {
      "pool_id": "0x3ea70ce0b34473692549f97e630a1d82dc05cea94fa55f81b50f10c8c6d8186f",
@@ -278,15 +278,15 @@
      "fee_setting": "350",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "107211068185362660829962",
-     "pool_tick": 6387,
+     "pool_liquidity": "113928307740661213237572",
+     "pool_tick": 6384,
      "tvl_usd_at_discovery": 350997.61,
-     "pool_price_usd": 733.5057524423298,
-     "pool_price_in_quote": 1.8940936308659433,
-     "quote_price_usd": 387.2595,
-     "gap_bps": 43.36355448935431,
-     "virtual_in_range_depth_usd": 114280576.08702663,
-     "quote_feed_age_minutes": 699.7666666666667
+     "pool_price_usd": 729.5800555868584,
+     "pool_price_in_quote": 1.8934366208017743,
+     "quote_price_usd": 385.32055817,
+     "gap_bps": -10.388172191637118,
+     "virtual_in_range_depth_usd": 120811759.43293697,
+     "quote_feed_age_minutes": 39.05
     },
     {
      "pool_id": "0x68beff3b4270ffbbb78a48d7670648909b9de6736456b0f450fee242e1d10a8b",
@@ -297,14 +297,14 @@
      "hook": "(none)",
      "flags": [],
      "pool_liquidity": "5567833746725463475256",
-     "pool_tick": 9948,
+     "pool_tick": 9966,
      "tvl_usd_at_discovery": 319503.65,
-     "pool_price_usd": 730.729942049144,
-     "pool_price_in_quote": 2.7041421015944462,
-     "quote_price_usd": 270.22616216,
-     "gap_bps": 5.3563911586388615,
-     "virtual_in_range_depth_usd": 4948327.130593253,
-     "quote_feed_age_minutes": 26.483333333333334
+     "pool_price_usd": 727.8909741299894,
+     "pool_price_in_quote": 2.7089859287667784,
+     "quote_price_usd": 268.695,
+     "gap_bps": -33.51554247877781,
+     "virtual_in_range_depth_usd": 4924693.5887743505,
+     "quote_feed_age_minutes": 25.983333333333334
     },
     {
      "pool_id": "0xe6e17efdbdd916526293cf1b509171be4ffb04f47c4a5fe1a7367acdaa6ffd82",
@@ -314,15 +314,15 @@
      "fee_setting": "500",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "13320745424890210045030",
-     "pool_tick": 4421,
+     "pool_liquidity": "15005343013575420629973",
+     "pool_tick": 4470,
      "tvl_usd_at_discovery": 288510.77,
-     "pool_price_usd": 729.0784522579577,
-     "pool_price_in_quote": 1.556042845323224,
+     "pool_price_usd": 732.6572194851171,
+     "pool_price_in_quote": 1.5636808644165774,
      "quote_price_usd": 468.54651493,
-     "gap_bps": -17.256263649022372,
-     "virtual_in_range_depth_usd": 15571197.44329232,
-     "quote_feed_age_minutes": 67.18333333333334
+     "gap_bps": 31.74520664562289,
+     "virtual_in_range_depth_usd": 17583393.525297496,
+     "quote_feed_age_minutes": 127.2
     },
     {
      "pool_id": "0xb8d9b6b622bb03dd06d95790553f327710a73d85d845a59fa9e652638ca96ae6",
@@ -332,15 +332,15 @@
      "fee_setting": "500",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "46482700848595164509005",
-     "pool_tick": 12231,
+     "pool_liquidity": "31999682728956017387202",
+     "pool_tick": 12240,
      "tvl_usd_at_discovery": 251029.92,
-     "pool_price_usd": 728.4616554499196,
-     "pool_price_in_quote": 3.3976385307860095,
+     "pool_price_usd": 729.1172614648871,
+     "pool_price_in_quote": 3.4006963612713945,
      "quote_price_usd": 214.40234117,
-     "gap_bps": -25.70161607025257,
-     "virtual_in_range_depth_usd": 36740026.06514783,
-     "quote_feed_age_minutes": 377.3333333333333
+     "gap_bps": -16.724877258178932,
+     "virtual_in_range_depth_usd": 25303996.552910782,
+     "quote_feed_age_minutes": 437.35
     },
     {
      "pool_id": "0x8dc0387af606d84be8e4c2fc1da7bdc6d467337e9f3e075113f968922a190847",
@@ -350,15 +350,15 @@
      "fee_setting": "350",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "33857345655658989477639",
-     "pool_tick": 418,
+     "pool_liquidity": "17710880009709093206573",
+     "pool_tick": 432,
      "tvl_usd_at_discovery": 217397.5,
-     "pool_price_usd": 732.1369550088881,
-     "pool_price_in_quote": 1.042782798211733,
-     "quote_price_usd": 702.09918716,
-     "gap_bps": 24.621601599778206,
-     "virtual_in_range_depth_usd": 48548777.94456901,
-     "quote_feed_age_minutes": 96.11666666666666
+     "pool_price_usd": 729.3451609331574,
+     "pool_price_in_quote": 1.044157650156203,
+     "quote_price_usd": 698.50099822,
+     "gap_bps": -13.604414731343887,
+     "virtual_in_range_depth_usd": 25282511.000379093,
+     "quote_feed_age_minutes": 33.6
     },
     {
      "pool_id": "0x7fb585f108d921de3b197cf7e26b5aebc96b035fec13f972b868e008ea062394",
@@ -368,15 +368,15 @@
      "fee_setting": "500",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "4279136088784310795443",
-     "pool_tick": 25655,
+     "pool_liquidity": "4157135914134480581389",
+     "pool_tick": 25678,
      "tvl_usd_at_discovery": 204477.02,
-     "pool_price_usd": 729.5940192240449,
-     "pool_price_in_quote": 13.006725026207935,
+     "pool_price_usd": 731.2539804014402,
+     "pool_price_in_quote": 13.036317728477513,
      "quote_price_usd": 56.0935991,
-     "gap_bps": -10.196978210757953,
-     "virtual_in_range_depth_usd": 1731344.0546403383,
-     "quote_feed_age_minutes": 65.58333333333333
+     "gap_bps": 12.531669158957104,
+     "virtual_in_range_depth_usd": 1683894.9480086262,
+     "quote_feed_age_minutes": 125.6
     },
     {
      "pool_id": "0x18074ca08154f613c70444ef22793ff1875e9bdc92bab25a5ee0f39107c77258",
@@ -386,15 +386,15 @@
      "fee_setting": "300",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "71787401671984907493714",
-     "pool_tick": 4597,
+     "pool_liquidity": "71763276316522919840509",
+     "pool_tick": 4601,
      "tvl_usd_at_discovery": 198278.12,
-     "pool_price_usd": 732.2388571806009,
-     "pool_price_in_quote": 1.5835680014811113,
+     "pool_price_usd": 732.5897372848842,
+     "pool_price_in_quote": 1.5843268283311898,
      "quote_price_usd": 462.39811394,
-     "gap_bps": 26.016874307723796,
-     "virtual_in_range_depth_usd": 83543495.58874644,
-     "quote_feed_age_minutes": 714.25
+     "gap_bps": 30.82122170325625,
+     "virtual_in_range_depth_usd": 83535426.80016345,
+     "quote_feed_age_minutes": 774.2666666666667
     },
     {
      "pool_id": "0x4c862e5846659b086fe73896bbb9058513417e4e6938a1be93aeb7a768fa5754",
@@ -405,14 +405,14 @@
      "hook": "(none)",
      "flags": [],
      "pool_liquidity": "1264191126545383041914",
-     "pool_tick": 7520,
+     "pool_tick": 7494,
      "tvl_usd_at_discovery": 176806.14,
-     "pool_price_usd": 730.2312025515789,
-     "pool_price_in_quote": 2.1212096346900142,
+     "pool_price_usd": 728.3716114997653,
+     "pool_price_in_quote": 2.1158078079234954,
      "quote_price_usd": 344.25225617,
-     "gap_bps": -1.472487928336798,
-     "virtual_in_range_depth_usd": 1267684.9198594454,
-     "quote_feed_age_minutes": 81.26666666666667
+     "gap_bps": -26.934522730180547,
+     "virtual_in_range_depth_usd": 1266069.7613660125,
+     "quote_feed_age_minutes": 141.28333333333333
     },
     {
      "pool_id": "0xcc2a903a8744a65258bb07fbeea553a25410f731c9fef306321d0c176a09542c",
@@ -422,15 +422,15 @@
      "fee_setting": "500",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "423800820916630503179",
-     "pool_tick": 573,
+     "pool_liquidity": "412345403416578648798",
+     "pool_tick": 616,
      "tvl_usd_at_discovery": 176107.01,
-     "pool_price_usd": 729.0408881590866,
-     "pool_price_in_quote": 1.0590401873680417,
+     "pool_price_usd": 732.1414667035001,
+     "pool_price_in_quote": 1.0635442382874853,
      "quote_price_usd": 688.39775568,
-     "gap_bps": -17.770601676096266,
-     "virtual_in_range_depth_usd": 600464.6641475579,
-     "quote_feed_age_minutes": 24.7
+     "gap_bps": 24.683376969752242,
+     "virtual_in_range_depth_usd": 585475.0315598506,
+     "quote_feed_age_minutes": 84.71666666666667
     },
     {
      "pool_id": "0xf38009b348295f907c1f2e22aba84d731de3b7360d312881df1c206e85ea3b0b",
@@ -448,7 +448,7 @@
      "quote_price_usd": 668.41768165,
      "gap_bps": -5.310379848788321,
      "virtual_in_range_depth_usd": 3498211.2854185184,
-     "quote_feed_age_minutes": 17.6
+     "quote_feed_age_minutes": 77.61666666666666
     },
     {
      "pool_id": "0xa821b3724b451b22476c5347471b2a96d185b86af8760f226273e34ab4b2b8a0",
@@ -459,17 +459,17 @@
      "hook": "(none)",
      "flags": [],
      "pool_liquidity": "46013315534752332520",
-     "pool_tick": 6382,
+     "pool_tick": 6381,
      "tvl_usd_at_discovery": 35594.86,
-     "pool_price_usd": 733.1004670551677,
-     "pool_price_in_quote": 1.893047083558099,
-     "quote_price_usd": 387.2595,
-     "gap_bps": 37.814274919237185,
-     "virtual_in_range_depth_usd": 49033.885869808975,
-     "quote_feed_age_minutes": 699.7666666666667
+     "pool_price_usd": 729.3792364476727,
+     "pool_price_in_quote": 1.8929154465874023,
+     "quote_price_usd": 385.32055817,
+     "gap_bps": -13.137843365756481,
+     "virtual_in_range_depth_usd": 48786.68529128081,
+     "quote_feed_age_minutes": 39.05
     }
    ],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "GLD",
@@ -478,7 +478,7 @@
    "flags": [],
    "chainlink_price_usd": 326.67529077,
    "chainlink_updated_at": "2026-12-31T03:25:02.000Z",
-   "feed_age_minutes": 310.3,
+   "feed_age_minutes": 370.3,
    "ui_multiplier": 1,
    "main_pool": {
     "pool_id": "0xfe281bbfa9aa658c1aa9c2ad1b0c62c4286f96c7cb1074296b54e869935a7a3a",
@@ -489,20 +489,20 @@
     "hook": "FablesRWA (verified)",
     "flags": [],
     "pool_liquidity": "139768928618243873",
-    "pool_tick": 218438,
+    "pool_tick": 218435,
     "tvl_usd_at_discovery": 337435.98,
-    "pool_price_usd": 326.43125446329793,
-    "pool_price_in_quote": 326.4398169796973,
+    "pool_price_usd": 326.53256403459284,
+    "pool_price_in_quote": 326.541129208412,
     "quote_price_usd": 0.99997377,
-    "gap_bps": -7.470301966422314,
-    "virtual_in_range_depth_usd": 5050458.455096703,
-    "quote_feed_age_minutes": 986.85
+    "gap_bps": -4.369070432928904,
+    "virtual_in_range_depth_usd": 5051242.111810099,
+    "quote_feed_age_minutes": 1046.8666666666666
    },
-   "pool_price_usd": 326.43125446329793,
-   "gap_bps": -7.47,
+   "pool_price_usd": 326.53256403459284,
+   "gap_bps": -4.37,
    "pool_liquidity": "139768928618243873",
    "other_pools": [],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "QQQ",
@@ -511,7 +511,7 @@
    "flags": [],
    "chainlink_price_usd": 668.41768165,
    "chainlink_updated_at": "2026-12-31T08:17:45.000Z",
-   "feed_age_minutes": 17.6,
+   "feed_age_minutes": 77.6,
    "ui_multiplier": 1.0019043440088464,
    "multiplier_not_one": true,
    "main_pool": {
@@ -523,17 +523,17 @@
     "hook": "hook 0x08e52564",
     "flags": [],
     "pool_liquidity": "15943999111515516",
-    "pool_tick": 211263,
+    "pool_tick": 211270,
     "tvl_usd_at_discovery": 37280.83,
-    "pool_price_usd": 668.9254733442161,
-    "pool_price_in_quote": 668.9430197196234,
+    "pool_price_usd": 668.4570564962792,
+    "pool_price_in_quote": 668.4745905847902,
     "quote_price_usd": 0.99997377,
-    "gap_bps": 7.596921927060253,
-    "virtual_in_range_depth_usd": 824727.4098989316,
-    "quote_feed_age_minutes": 986.85
+    "gap_bps": 0.5890754742155293,
+    "virtual_in_range_depth_usd": 824438.6005452904,
+    "quote_feed_age_minutes": 1046.8666666666666
    },
-   "pool_price_usd": 668.9254733442161,
-   "gap_bps": 7.6,
+   "pool_price_usd": 668.4570564962792,
+   "gap_bps": 0.59,
    "pool_liquidity": "15943999111515516",
    "other_pools": [
     {
@@ -544,15 +544,15 @@
      "fee_setting": "200",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "65988765528947280404974",
-     "pool_tick": 876,
+     "pool_liquidity": "73099375323468199630383",
+     "pool_tick": 880,
      "tvl_usd_at_discovery": 1093466.85,
-     "pool_price_usd": 669.048027770801,
-     "pool_price_in_quote": 0.916079056768481,
+     "pool_price_usd": 668.7883475599435,
+     "pool_price_in_quote": 0.9157234954444063,
      "quote_price_usd": 730.33874405,
-     "gap_bps": 9.430422595120923,
-     "virtual_in_range_depth_usd": 92255192.03475067,
-     "quote_feed_age_minutes": 787.4166666666666
+     "gap_bps": 5.545423469776764,
+     "virtual_in_range_depth_usd": 102176301.96555771,
+     "quote_feed_age_minutes": 847.4333333333333
     },
     {
      "pool_id": "0xf38009b348295f907c1f2e22aba84d731de3b7360d312881df1c206e85ea3b0b",
@@ -570,10 +570,10 @@
      "quote_price_usd": 730.33874405,
      "gap_bps": 5.3132013605309645,
      "virtual_in_range_depth_usd": 3500069.9555146294,
-     "quote_feed_age_minutes": 787.4166666666666
+     "quote_feed_age_minutes": 847.4333333333333
     }
    ],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "TSM",
@@ -582,7 +582,7 @@
    "flags": [],
    "chainlink_price_usd": 344.25225617,
    "chainlink_updated_at": "2026-12-31T07:14:05.000Z",
-   "feed_age_minutes": 81.3,
+   "feed_age_minutes": 141.3,
    "ui_multiplier": 1.0044221698713038,
    "multiplier_not_one": true,
    "main_pool": {
@@ -601,7 +601,7 @@
     "quote_price_usd": 0.99997377,
     "gap_bps": 50.17869015522071,
     "virtual_in_range_depth_usd": 214945.33737455975,
-    "quote_feed_age_minutes": 986.85
+    "quote_feed_age_minutes": 1046.8666666666666
    },
    "pool_price_usd": 345.979668899759,
    "gap_bps": 50.18,
@@ -616,17 +616,17 @@
      "hook": "(none)",
      "flags": [],
      "pool_liquidity": "1264191126545383041914",
-     "pool_tick": 7520,
+     "pool_tick": 7494,
      "tvl_usd_at_discovery": 176806.14,
-     "pool_price_usd": 344.3029543643992,
-     "pool_price_in_quote": 0.4714291240460712,
+     "pool_price_usd": 345.1819873785095,
+     "pool_price_in_quote": 0.4726327203515824,
      "quote_price_usd": 730.33874405,
-     "gap_bps": 1.472704782337906,
-     "virtual_in_range_depth_usd": 1267871.6124238428,
-     "quote_feed_age_minutes": 787.4166666666666
+     "gap_bps": 27.007265510857977,
+     "virtual_in_range_depth_usd": 1269489.0695860607,
+     "quote_feed_age_minutes": 847.4333333333333
     }
    ],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "INTC",
@@ -635,7 +635,7 @@
    "flags": [],
    "chainlink_price_usd": 56.0935991,
    "chainlink_updated_at": "2026-12-31T07:29:46.000Z",
-   "feed_age_minutes": 65.6,
+   "feed_age_minutes": 125.6,
    "ui_multiplier": 1,
    "main_pool": {
     "pool_id": "0x5e4c353496e4c82a406a38ca1eaad6d2d4cdb8d405d422faff84bcb6f548d97e",
@@ -646,17 +646,17 @@
     "hook": "FablesRWA (verified)",
     "flags": [],
     "pool_liquidity": "27724624835842213",
-    "pool_tick": 236008,
+    "pool_tick": 236024,
     "tvl_usd_at_discovery": 39513.24,
-    "pool_price_usd": 56.33629093435313,
-    "pool_price_in_quote": 56.33776867402545,
+    "pool_price_usd": 56.24359687287579,
+    "pool_price_in_quote": 56.245072181119106,
     "quote_price_usd": 0.99997377,
-    "gap_bps": 43.26551304373893,
-    "virtual_in_range_depth_usd": 416182.7764556826,
-    "quote_feed_age_minutes": 986.85
+    "gap_bps": 26.740621975135955,
+    "virtual_in_range_depth_usd": 415840.2481055375,
+    "quote_feed_age_minutes": 1046.8666666666666
    },
-   "pool_price_usd": 56.33629093435313,
-   "gap_bps": 43.27,
+   "pool_price_usd": 56.24359687287579,
+   "gap_bps": 26.74,
    "pool_liquidity": "27724624835842213",
    "other_pools": [
     {
@@ -668,14 +668,14 @@
      "hook": "(none)",
      "flags": [],
      "pool_liquidity": "2444605462627636",
-     "pool_tick": 235941,
+     "pool_tick": 235964,
      "tvl_usd_at_discovery": 27460.44,
-     "pool_price_usd": 56.716719150244444,
-     "pool_price_in_quote": 56.71820686881061,
+     "pool_price_usd": 56.584257173494606,
+     "pool_price_in_quote": 56.58574141749199,
      "quote_price_usd": 0.99997377,
-     "gap_bps": 111.08576740344073,
-     "virtual_in_range_depth_usd": 36820.41066797341,
-     "quote_feed_age_minutes": 986.85
+     "gap_bps": 87.47131247896831,
+     "virtual_in_range_depth_usd": 36777.3884734332,
+     "quote_feed_age_minutes": 1046.8666666666666
     },
     {
      "pool_id": "0x7fb585f108d921de3b197cf7e26b5aebc96b035fec13f972b868e008ea062394",
@@ -685,18 +685,18 @@
      "fee_setting": "500",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "4279136088784310795443",
-     "pool_tick": 25655,
+     "pool_liquidity": "4157135914134480581389",
+     "pool_tick": 25678,
      "tvl_usd_at_discovery": 204477.02,
-     "pool_price_usd": 56.150856005520374,
-     "pool_price_in_quote": 0.07688330444328202,
+     "pool_price_usd": 56.02339243808035,
+     "pool_price_in_quote": 0.07670877780276288,
      "quote_price_usd": 730.33874405,
-     "gap_bps": 10.207386660695795,
-     "virtual_in_range_depth_usd": 1733111.3044611793,
-     "quote_feed_age_minutes": 787.4166666666666
+     "gap_bps": -12.515984541210983,
+     "virtual_in_range_depth_usd": 1681787.3876947963,
+     "quote_feed_age_minutes": 847.4333333333333
     }
    ],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "MSFT",
@@ -705,7 +705,7 @@
    "flags": [],
    "chainlink_price_usd": 462.39811394,
    "chainlink_updated_at": "2026-12-30T20:41:06.000Z",
-   "feed_age_minutes": 714.3,
+   "feed_age_minutes": 774.3,
    "ui_multiplier": 1.0017371543785467,
    "multiplier_not_one": true,
    "main_pool": {
@@ -724,7 +724,7 @@
     "quote_price_usd": 0.99997377,
     "gap_bps": -10.421877055889807,
     "virtual_in_range_depth_usd": 443521.7665692581,
-    "quote_feed_age_minutes": 986.85
+    "quote_feed_age_minutes": 1046.8666666666666
    },
    "pool_price_usd": 461.9162083105642,
    "gap_bps": -10.42,
@@ -738,27 +738,27 @@
      "fee_setting": "300",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "71787401671984907493714",
-     "pool_tick": 4597,
+     "pool_liquidity": "71763276316522919840509",
+     "pool_tick": 4601,
      "tvl_usd_at_discovery": 198278.12,
-     "pool_price_usd": 461.1982203270804,
-     "pool_price_in_quote": 0.631485354001028,
+     "pool_price_usd": 460.9773255050434,
+     "pool_price_in_quote": 0.6311828987036244,
      "quote_price_usd": 730.33874405,
-     "gap_bps": -25.949362178308792,
-     "virtual_in_range_depth_usd": 83326705.54627901,
-     "quote_feed_age_minutes": 787.4166666666666
+     "gap_bps": -30.726518818391,
+     "virtual_in_range_depth_usd": 83278751.51380569,
+     "quote_feed_age_minutes": 847.4333333333333
     }
    ],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "META",
    "token": "0xc0D6457C16Cc70d6790Dd43521C899C87ce02f35",
    "feed": "0x7C38C00C30BEe9378381E7B6135d7283356D71b1",
    "flags": [],
-   "chainlink_price_usd": 702.09918716,
-   "chainlink_updated_at": "2026-12-31T06:59:14.000Z",
-   "feed_age_minutes": 96.1,
+   "chainlink_price_usd": 698.50099822,
+   "chainlink_updated_at": "2026-12-31T09:01:46.000Z",
+   "feed_age_minutes": 33.6,
    "ui_multiplier": 1.0010691406345722,
    "multiplier_not_one": true,
    "main_pool": {
@@ -770,17 +770,17 @@
     "hook": "(none)",
     "flags": [],
     "pool_liquidity": "62168555458055498",
-    "pool_tick": 210780,
+    "pool_tick": 210807,
     "tvl_usd_at_discovery": 235854.9,
-    "pool_price_usd": 702.0328434039501,
-    "pool_price_in_quote": 702.051258208453,
+    "pool_price_usd": 700.1222933569416,
+    "pool_price_in_quote": 700.1406580464021,
     "quote_price_usd": 0.99997377,
-    "gap_bps": -0.9449342381139528,
-    "virtual_in_range_depth_usd": 3294380.747501923,
-    "quote_feed_age_minutes": 986.85
+    "gap_bps": 23.21106399379645,
+    "virtual_in_range_depth_usd": 3289894.9407125255,
+    "quote_feed_age_minutes": 1046.8666666666666
    },
-   "pool_price_usd": 702.0328434039501,
-   "gap_bps": -0.94,
+   "pool_price_usd": 700.1222933569416,
+   "gap_bps": 23.21,
    "pool_liquidity": "62168555458055498",
    "other_pools": [
     {
@@ -791,18 +791,18 @@
      "fee_setting": "350",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "33857345655658989477639",
-     "pool_tick": 418,
+     "pool_liquidity": "17710880009709093206573",
+     "pool_tick": 432,
      "tvl_usd_at_discovery": 217397.5,
-     "pool_price_usd": 700.3747523477152,
-     "pool_price_in_quote": 0.9589724741479231,
+     "pool_price_usd": 699.4525624945077,
+     "pool_price_in_quote": 0.9577097863051646,
      "quote_price_usd": 730.33874405,
-     "gap_bps": -24.561128168516653,
-     "virtual_in_range_depth_usd": 48429536.668816864,
-     "quote_feed_age_minutes": 787.4166666666666
+     "gap_bps": 13.622947954727577,
+     "virtual_in_range_depth_usd": 25316953.233531393,
+     "quote_feed_age_minutes": 847.4333333333333
     }
    ],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "SNDK",
@@ -811,7 +811,7 @@
    "flags": [],
    "chainlink_price_usd": 680.12139096,
    "chainlink_updated_at": "2026-12-31T08:18:41.000Z",
-   "feed_age_minutes": 16.7,
+   "feed_age_minutes": 76.7,
    "ui_multiplier": 8,
    "multiplier_not_one": true,
    "main_pool": {
@@ -822,30 +822,30 @@
     "fee_setting": "10000",
     "hook": "(none)",
     "flags": [],
-    "pool_liquidity": "15011528285725250",
-    "pool_tick": 210988,
+    "pool_liquidity": "14997871728922971",
+    "pool_tick": 211035,
     "tvl_usd_at_discovery": 149615.28,
-    "pool_price_usd": 687.57992135417,
-    "pool_price_in_quote": 687.5979570485833,
+    "pool_price_usd": 684.3915836035105,
+    "pool_price_in_quote": 684.4095356656311,
     "quote_price_usd": 0.99997377,
-    "gap_bps": 109.66469358715784,
-    "virtual_in_range_depth_usd": 787246.6146109977,
-    "quote_feed_age_minutes": 986.85
+    "gap_bps": 62.78574237288889,
+    "virtual_in_range_depth_usd": 784704.71981364,
+    "quote_feed_age_minutes": 1046.8666666666666
    },
-   "pool_price_usd": 687.57992135417,
-   "gap_bps": 109.66,
-   "pool_liquidity": "15011528285725250",
+   "pool_price_usd": 684.3915836035105,
+   "gap_bps": 62.79,
+   "pool_liquidity": "14997871728922971",
    "other_pools": [],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "AMZN",
    "token": "0x12f190a9F9d7D37a250758b26824B97CE941bF54",
    "feed": "0xD5a1508ceD74c084eBf3cBe853e2C968fB2a651C",
    "flags": [],
-   "chainlink_price_usd": 270.22616216,
-   "chainlink_updated_at": "2026-12-31T08:08:52.000Z",
-   "feed_age_minutes": 26.5,
+   "chainlink_price_usd": 268.695,
+   "chainlink_updated_at": "2026-12-31T09:09:23.000Z",
+   "feed_age_minutes": 26,
    "ui_multiplier": 1,
    "main_pool": {
     "pool_id": "0x68beff3b4270ffbbb78a48d7670648909b9de6736456b0f450fee242e1d10a8b",
@@ -856,29 +856,29 @@
     "hook": "(none)",
     "flags": [],
     "pool_liquidity": "5567833746725463475256",
-    "pool_tick": 9948,
+    "pool_tick": 9966,
     "tvl_usd_at_discovery": 319503.65,
-    "pool_price_usd": 270.0814959463001,
-    "pool_price_in_quote": 0.369803051182247,
+    "pool_price_usd": 269.59857424673845,
+    "pool_price_in_quote": 0.3691418214398898,
     "quote_price_usd": 730.33874405,
-    "gap_bps": -5.353523601991219,
-    "virtual_in_range_depth_usd": 4945678.031984853,
-    "quote_feed_age_minutes": 787.4166666666666
+    "gap_bps": 33.62824938083917,
+    "virtual_in_range_depth_usd": 4941254.471187104,
+    "quote_feed_age_minutes": 847.4333333333333
    },
-   "pool_price_usd": 270.0814959463001,
-   "gap_bps": -5.35,
+   "pool_price_usd": 269.59857424673845,
+   "gap_bps": 33.63,
    "pool_liquidity": "5567833746725463475256",
    "other_pools": [],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "CRCL",
    "token": "0xdF0992E440dD0be65BD8439b609d6D4366bf1CB5",
    "feed": "0x6652eDf64bA3731C4F2D3ce821A0Fb1f1f6b482a",
    "flags": [],
-   "chainlink_price_usd": 45.09964852,
-   "chainlink_updated_at": "2026-12-31T07:04:46.000Z",
-   "feed_age_minutes": 90.6,
+   "chainlink_price_usd": 44.845,
+   "chainlink_updated_at": "2026-12-31T09:25:49.000Z",
+   "feed_age_minutes": 9.6,
    "ui_multiplier": 1,
    "main_pool": {
     "pool_id": "0x628c98ab436ee34a6a7decd606242890582591bdf7c9a35d90e0d08021c31ea0",
@@ -889,17 +889,17 @@
     "hook": "(none)",
     "flags": [],
     "pool_liquidity": "1592251734389508",
-    "pool_tick": 238220,
+    "pool_tick": 238267,
     "tvl_usd_at_discovery": 71434.16,
-    "pool_price_usd": 45.157561208757514,
-    "pool_price_in_quote": 45.15874572265782,
+    "pool_price_usd": 44.944386247258706,
+    "pool_price_in_quote": 44.9455651694331,
     "quote_price_usd": 0.99997377,
-    "gap_bps": 12.841051018796595,
-    "virtual_in_range_depth_usd": 21399.383905769788,
-    "quote_feed_age_minutes": 986.85
+    "gap_bps": 22.16216908433645,
+    "virtual_in_range_depth_usd": 21348.814198372187,
+    "quote_feed_age_minutes": 1046.8666666666666
    },
-   "pool_price_usd": 45.157561208757514,
-   "gap_bps": 12.84,
+   "pool_price_usd": 44.944386247258706,
+   "gap_bps": 22.16,
    "pool_liquidity": "1592251734389508",
    "other_pools": [
     {
@@ -911,14 +911,14 @@
      "hook": "(none)",
      "flags": [],
      "pool_liquidity": "280728235373207026429",
-     "pool_tick": 35939,
+     "pool_tick": 35919,
      "tvl_usd_at_discovery": 248958.78,
-     "pool_price_usd": 45.07459815701494,
-     "pool_price_in_quote": 0.02749493847630444,
-     "quote_price_usd": 1639.37803301,
-     "gap_bps": -5.554447497291203,
-     "virtual_in_range_depth_usd": 152623.55983639392,
-     "quote_feed_age_minutes": 26.4
+     "pool_price_usd": 44.88697536495377,
+     "pool_price_in_quote": 0.027550716999074708,
+     "quote_price_usd": 1629.2489,
+     "gap_bps": 9.360099220374865,
+     "virtual_in_range_depth_usd": 151834.3311673858,
+     "quote_feed_age_minutes": 14.383333333333333
     },
     {
      "pool_id": "0x10906975ba92bce9209431984d3e3e4b0eac706db274e8d1a29358331a555987",
@@ -929,17 +929,17 @@
      "hook": "(none)",
      "flags": [],
      "pool_liquidity": "147069656119686503761",
-     "pool_tick": 35947,
+     "pool_tick": 35938,
      "tvl_usd_at_discovery": 179245.5,
-     "pool_price_usd": 45.0382699533451,
-     "pool_price_in_quote": 0.027472778728559657,
-     "quote_price_usd": 1639.37803301,
-     "gap_bps": -13.609544346600163,
-     "virtual_in_range_depth_usd": 79925.15334196053,
-     "quote_feed_age_minutes": 26.4
+     "pool_price_usd": 44.80147644471148,
+     "pool_price_in_quote": 0.027498239492266333,
+     "quote_price_usd": 1629.2489,
+     "gap_bps": -9.705330647455911,
+     "virtual_in_range_depth_usd": 79468.12277951147,
+     "quote_feed_age_minutes": 14.383333333333333
     }
    ],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "GOOGL",
@@ -948,7 +948,7 @@
    "flags": [],
    "chainlink_price_usd": 280.72100635,
    "chainlink_updated_at": "2026-12-31T07:02:35.000Z",
-   "feed_age_minutes": 92.8,
+   "feed_age_minutes": 152.8,
    "ui_multiplier": 1.0007281376189017,
    "multiplier_not_one": true,
    "main_pool": {
@@ -960,17 +960,17 @@
     "hook": "(none)",
     "flags": [],
     "pool_liquidity": "25977175199605738",
-    "pool_tick": -219958,
+    "pool_tick": -219959,
     "tvl_usd_at_discovery": 173913.08,
-    "pool_price_usd": 280.4390504604249,
-    "pool_price_in_quote": 280.4464065696692,
+    "pool_price_usd": 280.4024274460369,
+    "pool_price_in_quote": 280.40978259463435,
     "quote_price_usd": 0.99997377,
-    "gap_bps": -10.043989697855453,
-    "virtual_in_range_depth_usd": 870032.4824769311,
-    "quote_feed_age_minutes": 986.85
+    "gap_bps": -11.348595108906798,
+    "virtual_in_range_depth_usd": 869975.6711084587,
+    "quote_feed_age_minutes": 1046.8666666666666
    },
-   "pool_price_usd": 280.4390504604249,
-   "gap_bps": -10.04,
+   "pool_price_usd": 280.4024274460369,
+   "gap_bps": -11.35,
    "pool_liquidity": "25977175199605738",
    "other_pools": [
     {
@@ -981,18 +981,18 @@
      "fee_setting": "250",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "96756541884663432872088",
-     "pool_tick": 9589,
+     "pool_liquidity": "145693507333001828580610",
+     "pool_tick": 9591,
      "tvl_usd_at_discovery": 573301.98,
-     "pool_price_usd": 279.9493861776772,
-     "pool_price_in_quote": 0.3833144393042244,
+     "pool_price_usd": 279.88010586603394,
+     "pool_price_in_quote": 0.3832195787861324,
      "quote_price_usd": 730.33874405,
-     "gap_bps": -27.487083434032375,
-     "virtual_in_range_depth_usd": 87500848.36344361,
-     "quote_feed_age_minutes": 787.4166666666666
+     "gap_bps": -29.95502527223105,
+     "virtual_in_range_depth_usd": 131740218.35676263,
+     "quote_feed_age_minutes": 847.4333333333333
     }
    ],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "PLTR",
@@ -1001,7 +1001,7 @@
    "flags": [],
    "chainlink_price_usd": 214.40234117,
    "chainlink_updated_at": "2026-12-31T02:18:01.000Z",
-   "feed_age_minutes": 377.3,
+   "feed_age_minutes": 437.4,
    "ui_multiplier": 1,
    "main_pool": {
     "pool_id": "0xee430ee1003e1985e1828a01b9a20dad67ad4302994fe2abb4a173de4ac54623",
@@ -1019,7 +1019,7 @@
     "quote_price_usd": 0.99997377,
     "gap_bps": -51.677340886487706,
     "virtual_in_range_depth_usd": 4029093.6437399844,
-    "quote_feed_age_minutes": 986.85
+    "quote_feed_age_minutes": 1046.8666666666666
    },
    "pool_price_usd": 213.2943668828497,
    "gap_bps": -51.68,
@@ -1033,18 +1033,18 @@
      "fee_setting": "500",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "46482700848595164509005",
-     "pool_tick": 12231,
+     "pool_liquidity": "31999682728956017387202",
+     "pool_tick": 12240,
      "tvl_usd_at_discovery": 251029.92,
-     "pool_price_usd": 214.95480976931452,
-     "pool_price_in_quote": 0.29432206838337804,
+     "pool_price_usd": 214.76152718820015,
+     "pool_price_in_quote": 0.2940574205296403,
      "quote_price_usd": 730.33874405,
-     "gap_bps": 25.76784359255057,
-     "virtual_in_range_depth_usd": 36834697.18967113,
-     "quote_feed_age_minutes": 787.4166666666666
+     "gap_bps": 16.752896271563987,
+     "virtual_in_range_depth_usd": 25346388.075861476,
+     "quote_feed_age_minutes": 847.4333333333333
     }
    ],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "MU",
@@ -1053,7 +1053,7 @@
    "flags": [],
    "chainlink_price_usd": 688.39775568,
    "chainlink_updated_at": "2026-12-31T08:10:39.000Z",
-   "feed_age_minutes": 24.7,
+   "feed_age_minutes": 84.7,
    "ui_multiplier": 1.000320749750181,
    "multiplier_not_one": true,
    "main_pool": {
@@ -1064,19 +1064,19 @@
     "fee_setting": "500",
     "hook": "(none)",
     "flags": [],
-    "pool_liquidity": "209282033813632845",
-    "pool_tick": 210962,
+    "pool_liquidity": "181899440773910650",
+    "pool_tick": 211005,
     "tvl_usd_at_discovery": 212193.98,
-    "pool_price_usd": 689.4111135073962,
-    "pool_price_in_quote": 689.4291972352397,
+    "pool_price_usd": 686.3948881752938,
+    "pool_price_in_quote": 686.4128927854715,
     "quote_price_usd": 0.99997377,
-    "gap_bps": 14.720527762254815,
-    "virtual_in_range_depth_usd": 10989941.66094485,
-    "quote_feed_age_minutes": 986.85
+    "gap_bps": -29.09462571864196,
+    "virtual_in_range_depth_usd": 9531092.489597883,
+    "quote_feed_age_minutes": 1046.8666666666666
    },
-   "pool_price_usd": 689.4111135073962,
-   "gap_bps": 14.72,
-   "pool_liquidity": "209282033813632845",
+   "pool_price_usd": 686.3948881752938,
+   "gap_bps": -29.09,
+   "pool_liquidity": "181899440773910650",
    "other_pools": [
     {
      "pool_id": "0x6fa3ee0048e78bf0a513eb0ab56f482944a767c21db990fcf555605e69f05659",
@@ -1087,14 +1087,14 @@
      "hook": "(none)",
      "flags": [],
      "pool_liquidity": "13762442140837021",
-     "pool_tick": 210876,
+     "pool_tick": 210911,
      "tvl_usd_at_discovery": 145601.41,
-     "pool_price_usd": 695.3606688712941,
-     "pool_price_in_quote": 695.3789086600683,
+     "pool_price_usd": 692.886881678189,
+     "pool_price_in_quote": 692.905056577823,
      "quote_price_usd": 0.99997377,
-     "gap_bps": 101.14665734806353,
-     "virtual_in_range_depth_usd": 725813.2082422071,
-     "quote_feed_age_minutes": 986.85
+     "gap_bps": 65.21122361525637,
+     "virtual_in_range_depth_usd": 724520.9959754396,
+     "quote_feed_age_minutes": 1046.8666666666666
     },
     {
      "pool_id": "0xcc2a903a8744a65258bb07fbeea553a25410f731c9fef306321d0c176a09542c",
@@ -1104,18 +1104,18 @@
      "fee_setting": "500",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "423800820916630503179",
-     "pool_tick": 573,
+     "pool_liquidity": "412345403416578648798",
+     "pool_tick": 616,
      "tvl_usd_at_discovery": 176107.01,
-     "pool_price_usd": 689.6232577019193,
-     "pool_price_in_quote": 0.9442512304327467,
+     "pool_price_usd": 686.702741416745,
+     "pool_price_in_quote": 0.9402523787916862,
      "quote_price_usd": 730.33874405,
-     "gap_bps": 17.802237322937387,
-     "virtual_in_range_depth_usd": 601533.6255930772,
-     "quote_feed_age_minutes": 787.4166666666666
+     "gap_bps": -24.622600077781165,
+     "virtual_in_range_depth_usd": 584033.4398040881,
+     "quote_feed_age_minutes": 847.4333333333333
     }
    ],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "AMD",
@@ -1124,7 +1124,7 @@
    "flags": [],
    "chainlink_price_usd": 468.54651493,
    "chainlink_updated_at": "2026-12-31T07:28:10.000Z",
-   "feed_age_minutes": 67.2,
+   "feed_age_minutes": 127.2,
    "ui_multiplier": 1,
    "main_pool": {
     "pool_id": "0xde9f85fdd9e05a943a52f2c69ffafe3064a3287df03d02c9b431bc92d4781274",
@@ -1135,17 +1135,17 @@
     "hook": "(none)",
     "flags": [],
     "pool_liquidity": "20066294564205638",
-    "pool_tick": 214740,
+    "pool_tick": 214764,
     "tvl_usd_at_discovery": 130842.21,
-    "pool_price_usd": 472.47727484672754,
-    "pool_price_in_quote": 472.48966825072574,
+    "pool_price_usd": 471.352309483117,
+    "pool_price_in_quote": 471.36467337849973,
     "quote_price_usd": 0.99997377,
-    "gap_bps": 83.89262947169262,
-    "virtual_in_range_depth_usd": 872332.283738984,
-    "quote_feed_age_minutes": 986.85
+    "gap_bps": 59.88294574202868,
+    "virtual_in_range_depth_usd": 871293.1560425779,
+    "quote_feed_age_minutes": 1046.8666666666666
    },
-   "pool_price_usd": 472.47727484672754,
-   "gap_bps": 83.89,
+   "pool_price_usd": 471.352309483117,
+   "gap_bps": 59.88,
    "pool_liquidity": "20066294564205638",
    "other_pools": [
     {
@@ -1156,27 +1156,27 @@
      "fee_setting": "500",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "13320745424890210045030",
-     "pool_tick": 4421,
+     "pool_liquidity": "15005343013575420629973",
+     "pool_tick": 4470,
      "tvl_usd_at_discovery": 288510.77,
-     "pool_price_usd": 469.3564487925734,
-     "pool_price_in_quote": 0.6426558259662049,
+     "pool_price_usd": 467.06381120964573,
+     "pool_price_in_quote": 0.6395166832031985,
      "quote_price_usd": 730.33874405,
-     "gap_bps": 17.286092986827974,
-     "virtual_in_range_depth_usd": 15598113.959984422,
-     "quote_feed_age_minutes": 787.4166666666666
+     "gap_bps": -31.644749733669006,
+     "virtual_in_range_depth_usd": 17527751.31653983,
+     "quote_feed_age_minutes": 847.4333333333333
     }
    ],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "NVDA",
    "token": "0xd0601CE157Db5bdC3162BbaC2a2C8aF5320D9EEC",
    "feed": "0x379EC4f7C378F34a1B47E4F3cbeBCbAC3E8E9F15",
    "flags": [],
-   "chainlink_price_usd": 136.34218703,
-   "chainlink_updated_at": "2026-12-31T06:51:37.000Z",
-   "feed_age_minutes": 103.7,
+   "chainlink_price_usd": 135.64479465,
+   "chainlink_updated_at": "2026-12-31T09:24:40.000Z",
+   "feed_age_minutes": 10.7,
    "ui_multiplier": 1.0018819311192606,
    "multiplier_not_one": true,
    "main_pool": {
@@ -1188,17 +1188,17 @@
     "hook": "(none)",
     "flags": [],
     "pool_liquidity": "5118395483505020",
-    "pool_tick": 227201,
+    "pool_tick": 227228,
     "tvl_usd_at_discovery": 175774.16,
-    "pool_price_usd": 135.91422775718007,
-    "pool_price_in_quote": 135.91779288088733,
+    "pool_price_usd": 135.5390582192566,
+    "pool_price_in_quote": 135.54261350200875,
     "quote_price_usd": 0.99997377,
-    "gap_bps": -31.38861728290696,
-    "virtual_in_range_depth_usd": 119341.25490995513,
-    "quote_feed_age_minutes": 986.85
+    "gap_bps": -7.795096820061106,
+    "virtual_in_range_depth_usd": 119176.42984256768,
+    "quote_feed_age_minutes": 1046.8666666666666
    },
-   "pool_price_usd": 135.91422775718007,
-   "gap_bps": -31.39,
+   "pool_price_usd": 135.5390582192566,
+   "gap_bps": -7.8,
    "pool_liquidity": "5118395483505020",
    "other_pools": [
     {
@@ -1210,14 +1210,14 @@
      "hook": "FablesRWA (verified)",
      "flags": [],
      "pool_liquidity": "32076066340493021",
-     "pool_tick": 227190,
+     "pool_tick": 227209,
      "tvl_usd_at_discovery": 94894.76,
-     "pool_price_usd": 136.06071208549324,
-     "pool_price_in_quote": 136.06428105158523,
+     "pool_price_usd": 135.80552434725647,
+     "pool_price_in_quote": 135.8090866195985,
      "quote_price_usd": 0.99997377,
-     "gap_bps": -20.644743247724243,
-     "virtual_in_range_depth_usd": 748293.1551300199,
-     "quote_feed_age_minutes": 986.85
+     "gap_bps": 11.849308163368667,
+     "virtual_in_range_depth_usd": 747591.0977354636,
+     "quote_feed_age_minutes": 1046.8666666666666
     },
     {
      "pool_id": "0x71f9660f9535e3e81d720696a58ea80274da8b2c6eb7c3acb22611d977439a5c",
@@ -1228,14 +1228,14 @@
      "hook": "(none)",
      "flags": [],
      "pool_liquidity": "871317758313657135728",
-     "pool_tick": 24880,
+     "pool_tick": 24855,
      "tvl_usd_at_discovery": 74338.41,
-     "pool_price_usd": 136.19703926617757,
-     "pool_price_in_quote": 0.08307848252432133,
-     "quote_price_usd": 1639.37803301,
-     "gap_bps": -10.645843886198216,
-     "virtual_in_range_depth_usd": 823436.1898053227,
-     "quote_feed_age_minutes": 26.4
+     "pool_price_usd": 135.69510884010506,
+     "pool_price_in_quote": 0.08328691143514355,
+     "quote_price_usd": 1629.2489,
+     "gap_bps": 3.7092606638458765,
+     "virtual_in_range_depth_usd": 819374.372074245,
+     "quote_feed_age_minutes": 14.383333333333333
     },
     {
      "pool_id": "0xaa8039d8e39d2bbcae23762e71f5a12162875a61848f0d96914c827f61877ef6",
@@ -1245,17 +1245,17 @@
      "fee_setting": "50000",
      "hook": "(none)",
      "flags": [
-      "|gap| above 300 bps (428)"
+      "|gap| above 300 bps (417)"
      ],
      "pool_liquidity": "216446147922843770238",
      "pool_tick": 24451,
      "tvl_usd_at_discovery": 32166.75,
-     "pool_price_usd": 142.1768345986195,
+     "pool_price_usd": 141.29837457317555,
      "pool_price_in_quote": 0.08672608253605422,
-     "quote_price_usd": 1639.37803301,
-     "gap_bps": 427.94146813382804,
-     "virtual_in_range_depth_usd": 208994.0071251601,
-     "quote_feed_age_minutes": 26.4
+     "quote_price_usd": 1629.2489,
+     "gap_bps": 416.79298772675435,
+     "virtual_in_range_depth_usd": 207702.7075872635,
+     "quote_feed_age_minutes": 14.383333333333333
     },
     {
      "pool_id": "0xda14bf8a87711e1f30dbe620f2df3fdf371f7503f1a72202d15631f657651ec0",
@@ -1265,27 +1265,27 @@
      "fee_setting": "250",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "44056490196075439641580",
-     "pool_tick": 16797,
+     "pool_liquidity": "36510820175285160362929",
+     "pool_tick": 16817,
      "tvl_usd_at_discovery": 527034.44,
-     "pool_price_usd": 136.1617073076947,
-     "pool_price_in_quote": 0.186436374103101,
+     "pool_price_usd": 135.8832318125977,
+     "pool_price_in_quote": 0.18605507775621302,
      "quote_price_usd": 730.33874405,
-     "gap_bps": -13.237261792314289,
-     "virtual_in_range_depth_usd": 27786225.484327577,
-     "quote_feed_age_minutes": 787.4166666666666
+     "gap_bps": 17.578054743120607,
+     "virtual_in_range_depth_usd": 23003646.682742715,
+     "quote_feed_age_minutes": 847.4333333333333
     }
    ],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "COIN",
    "token": "0x6330D8C3178a418788dF01a47479c0ce7CCF450b",
    "feed": "0xA3a468A452940B7D6b69991207B508c609a98Ef2",
    "flags": [],
-   "chainlink_price_usd": 97.185054,
-   "chainlink_updated_at": "2026-12-31T07:02:02.000Z",
-   "feed_age_minutes": 93.3,
+   "chainlink_price_usd": 96.675,
+   "chainlink_updated_at": "2026-12-31T09:26:04.000Z",
+   "feed_age_minutes": 9.3,
    "ui_multiplier": 1,
    "main_pool": {
     "pool_id": "0x007a13fa152f6dc383cad20a8eaab4e1e2538b606936eae2a424f8aa47d6db31",
@@ -1301,12 +1301,12 @@
     "pool_price_usd": 96.74894619856074,
     "pool_price_in_quote": 96.7514839899858,
     "quote_price_usd": 0.99997377,
-    "gap_bps": -44.87395782475451,
+    "gap_bps": 7.648947355650137,
     "virtual_in_range_depth_usd": 277690.5766300551,
-    "quote_feed_age_minutes": 986.85
+    "quote_feed_age_minutes": 1046.8666666666666
    },
    "pool_price_usd": 96.74894619856074,
-   "gap_bps": -44.87,
+   "gap_bps": 7.65,
    "pool_liquidity": "14116067319079337",
    "other_pools": [
     {
@@ -1317,20 +1317,20 @@
      "fee_setting": "50000",
      "hook": "(none)",
      "flags": [
-      "|gap| above 300 bps (451)"
+      "|gap| above 300 bps (441)"
      ],
      "pool_liquidity": "81193197180398606974",
      "pool_tick": 27814,
      "tvl_usd_at_discovery": 21775.68,
-     "pool_price_usd": 101.56795121592336,
+     "pool_price_usd": 100.94039901825828,
      "pool_price_in_quote": 0.06195517395669764,
-     "quote_price_usd": 1639.37803301,
-     "gap_bps": 450.9846972892936,
-     "virtual_in_range_depth_usd": 66262.45779165921,
-     "quote_feed_age_minutes": 26.4
+     "quote_price_usd": 1629.2489,
+     "gap_bps": 441.2101389457749,
+     "virtual_in_range_depth_usd": 65853.0456639946,
+     "quote_feed_age_minutes": 14.383333333333333
     }
    ],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "ORCL",
@@ -1339,7 +1339,7 @@
    "flags": [],
    "chainlink_price_usd": 113.71510851,
    "chainlink_updated_at": "2026-12-31T07:16:25.000Z",
-   "feed_age_minutes": 78.9,
+   "feed_age_minutes": 139,
    "ui_multiplier": 1.0047629169067926,
    "multiplier_not_one": true,
    "main_pool": {
@@ -1353,18 +1353,18 @@
     "pool_liquidity": "54895223768740829",
     "pool_tick": 228972,
     "tvl_usd_at_discovery": 110044.98,
-    "pool_price_usd": 113.85002446458867,
-    "pool_price_in_quote": 113.85301082906273,
+    "pool_price_usd": 113.85013951572171,
+    "pool_price_in_quote": 113.85312588321362,
     "quote_price_usd": 0.99997377,
-    "gap_bps": 11.864382521941964,
-    "virtual_in_range_depth_usd": 1171454.4964499879,
-    "quote_feed_age_minutes": 986.85
+    "gap_bps": 11.874500010685901,
+    "virtual_in_range_depth_usd": 1171455.0883564618,
+    "quote_feed_age_minutes": 1046.8666666666666
    },
-   "pool_price_usd": 113.85002446458867,
-   "gap_bps": 11.86,
+   "pool_price_usd": 113.85013951572171,
+   "gap_bps": 11.87,
    "pool_liquidity": "54895223768740829",
    "other_pools": [],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "AAPL",
@@ -1373,7 +1373,7 @@
    "flags": [],
    "chainlink_price_usd": 339.36346233,
    "chainlink_updated_at": "2026-12-30T17:50:56.000Z",
-   "feed_age_minutes": 884.4,
+   "feed_age_minutes": 944.4,
    "ui_multiplier": 1.0010906169653886,
    "multiplier_not_one": true,
    "main_pool": {
@@ -1392,7 +1392,7 @@
     "quote_price_usd": 0.99997377,
     "gap_bps": 10.283037743789194,
     "virtual_in_range_depth_usd": 9626814.471250787,
-    "quote_feed_age_minutes": 986.85
+    "quote_feed_age_minutes": 1046.8666666666666
    },
    "pool_price_usd": 339.71243105920024,
    "gap_bps": 10.28,
@@ -1406,27 +1406,27 @@
      "fee_setting": "350",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "109246533470477159328240",
-     "pool_tick": 7683,
+     "pool_liquidity": "108861559132109928535046",
+     "pool_tick": 7673,
      "tvl_usd_at_discovery": 458139.05,
-     "pool_price_usd": 338.73336915158524,
-     "pool_price_in_quote": 0.46380309399058134,
+     "pool_price_usd": 339.05870627517305,
+     "pool_price_in_quote": 0.46424855457478054,
      "quote_price_usd": 730.33874405,
-     "gap_bps": -18.56691271619747,
-     "virtual_in_range_depth_usd": 108674793.05836487,
-     "quote_feed_age_minutes": 787.4166666666666
+     "gap_bps": -8.980225883321687,
+     "virtual_in_range_depth_usd": 108343825.54866996,
+     "quote_feed_age_minutes": 847.4333333333333
     }
    ],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "MSTR",
    "token": "0xec262a75e413fAfD0dF80480274532C79D42da09",
    "feed": "0x396118bdFB181e6240E74D243F266B061c0edc3D",
    "flags": [],
-   "chainlink_price_usd": 67.05726106,
-   "chainlink_updated_at": "2026-12-31T07:31:46.000Z",
-   "feed_age_minutes": 63.6,
+   "chainlink_price_usd": 66.695,
+   "chainlink_updated_at": "2026-12-31T09:20:19.000Z",
+   "feed_age_minutes": 15.1,
    "ui_multiplier": 1,
    "main_pool": {
     "pool_id": "0x319bac87e616a89e241c10aeb8afd4892a852cdd8b373cd9765ecddc40b87cfe",
@@ -1436,19 +1436,19 @@
     "fee_setting": "2500",
     "hook": "(none)",
     "flags": [],
-    "pool_liquidity": "216029638390688315",
-    "pool_tick": 234275,
+    "pool_liquidity": "215324619845963747",
+    "pool_tick": 234331,
     "tvl_usd_at_discovery": 931745.52,
-    "pool_price_usd": 66.9963248631373,
-    "pool_price_in_quote": 66.99808222283401,
+    "pool_price_usd": 66.62167898531581,
+    "pool_price_in_quote": 66.62342651779338,
     "quote_price_usd": 0.99997377,
-    "gap_bps": -9.087188456470857,
-    "virtual_in_range_depth_usd": 3536414.2214766834,
-    "quote_feed_age_minutes": 986.85
+    "gap_bps": -10.993479973638612,
+    "virtual_in_range_depth_usd": 3515003.6125852964,
+    "quote_feed_age_minutes": 1046.8666666666666
    },
-   "pool_price_usd": 66.9963248631373,
-   "gap_bps": -9.09,
-   "pool_liquidity": "216029638390688315",
+   "pool_price_usd": 66.62167898531581,
+   "gap_bps": -10.99,
+   "pool_liquidity": "215324619845963747",
    "other_pools": [
     {
      "pool_id": "0x1dae69f15c48eef452c79360cc8df58f5d5c3c1e6324ff8777d58c1feb053cdc",
@@ -1459,26 +1459,26 @@
      "hook": "(none)",
      "flags": [],
      "pool_liquidity": "79244029596061995642",
-     "pool_tick": 31990,
+     "pool_tick": 31957,
      "tvl_usd_at_discovery": 408251.3,
-     "pool_price_usd": 66.89713446722186,
-     "pool_price_in_quote": 0.04080641140737659,
-     "quote_price_usd": 1639.37803301,
-     "gap_bps": -23.879083375455302,
-     "virtual_in_range_depth_usd": 52485.56304179337,
-     "quote_feed_age_minutes": 26.4
+     "pool_price_usd": 66.70430712595692,
+     "pool_price_in_quote": 0.040941753666954704,
+     "quote_price_usd": 1629.2489,
+     "gap_bps": 1.3954758163164924,
+     "virtual_in_range_depth_usd": 52247.70324873953,
+     "quote_feed_age_minutes": 14.383333333333333
     }
    ],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "TSLA",
    "token": "0x322F0929c4625eD5bAd873c95208D54E1c003b2d",
    "feed": "0x4A1166a659A55625345e9515b32adECea5547C38",
    "flags": [],
-   "chainlink_price_usd": 387.2595,
-   "chainlink_updated_at": "2026-12-30T20:55:35.000Z",
-   "feed_age_minutes": 699.8,
+   "chainlink_price_usd": 385.32055817,
+   "chainlink_updated_at": "2026-12-31T08:56:19.000Z",
+   "feed_age_minutes": 39.1,
    "ui_multiplier": 1,
    "main_pool": {
     "pool_id": "0x8517f8071ae5b831b738052f12125e8e3d6c158b78728aa44ce3b25e5104d32e",
@@ -1489,17 +1489,17 @@
     "hook": "(none)",
     "flags": [],
     "pool_liquidity": "254208350248338107",
-    "pool_tick": -216744,
+    "pool_tick": -216753,
     "tvl_usd_at_discovery": 218410.86,
-    "pool_price_usd": 386.72698472882524,
-    "pool_price_in_quote": 386.7371288437148,
+    "pool_price_usd": 386.36573133765256,
+    "pool_price_in_quote": 386.37586597661715,
     "quote_price_usd": 0.99997377,
-    "gap_bps": -13.750863985899871,
-    "virtual_in_range_depth_usd": 9998074.084310733,
-    "quote_feed_age_minutes": 986.85
+    "gap_bps": 27.124770414959652,
+    "virtual_in_range_depth_usd": 9993403.241329946,
+    "quote_feed_age_minutes": 1046.8666666666666
    },
-   "pool_price_usd": 386.72698472882524,
-   "gap_bps": -13.75,
+   "pool_price_usd": 386.36573133765256,
+   "gap_bps": 27.12,
    "pool_liquidity": "254208350248338107",
    "other_pools": [
     {
@@ -1510,15 +1510,15 @@
      "fee_setting": "350",
      "hook": "(none)",
      "flags": [],
-     "pool_liquidity": "107211068185362660829962",
-     "pool_tick": 6387,
+     "pool_liquidity": "113928307740661213237572",
+     "pool_tick": 6384,
      "tvl_usd_at_discovery": 350997.61,
-     "pool_price_usd": 385.5874557352812,
-     "pool_price_in_quote": 0.5279570047140801,
+     "pool_price_usd": 385.7212520484253,
+     "pool_price_in_quote": 0.5281402023250985,
      "quote_price_usd": 730.33874405,
-     "gap_bps": -43.176326590278784,
-     "virtual_in_range_depth_usd": 113787154.53942075,
-     "quote_feed_age_minutes": 787.4166666666666
+     "gap_bps": 10.39897482574729,
+     "virtual_in_range_depth_usd": 120937391.27743672,
+     "quote_feed_age_minutes": 847.4333333333333
     },
     {
      "pool_id": "0xa821b3724b451b22476c5347471b2a96d185b86af8760f226273e34ab4b2b8a0",
@@ -1529,26 +1529,26 @@
      "hook": "(none)",
      "flags": [],
      "pool_liquidity": "46013315534752332520",
-     "pool_tick": 6382,
+     "pool_tick": 6381,
      "tvl_usd_at_discovery": 35594.86,
-     "pool_price_usd": 385.8006229180962,
-     "pool_price_in_quote": 0.5282488791142153,
+     "pool_price_usd": 385.82745223336514,
+     "pool_price_in_quote": 0.5282856145544305,
      "quote_price_usd": 730.33874405,
-     "gap_bps": -37.67182165715183,
-     "virtual_in_range_depth_usd": 48849.16628944452,
-     "quote_feed_age_minutes": 787.4166666666666
+     "gap_bps": 13.155126364720784,
+     "virtual_in_range_depth_usd": 48850.864792273074,
+     "quote_feed_age_minutes": 847.4333333333333
     }
    ],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "CRWV",
    "token": "0x5f10A1C971B69e47e059e1dC91901B59b3fB49C3",
    "feed": "0xe1b3aABCAFAd1c94708dc1367dcfF8Aa4407487C",
    "flags": [],
-   "chainlink_price_usd": 53.66384795,
-   "chainlink_updated_at": "2026-12-31T07:44:15.000Z",
-   "feed_age_minutes": 51.1,
+   "chainlink_price_usd": 53.38,
+   "chainlink_updated_at": "2026-12-31T09:20:17.000Z",
+   "feed_age_minutes": 15.1,
    "ui_multiplier": 1,
    "main_pool": {
     "pool_id": "0x237014478f7ef98afbe7412ac35b6a3f96b8fb111de48b7c4dbf49dba4bd9c4b",
@@ -1559,20 +1559,20 @@
     "hook": "(none)",
     "flags": [],
     "pool_liquidity": "111125750590809119",
-    "pool_tick": -236455,
+    "pool_tick": -236475,
     "tvl_usd_at_discovery": 253417.63,
-    "pool_price_usd": 53.88036379286482,
-    "pool_price_in_quote": 53.88177711187846,
+    "pool_price_usd": 53.771302463919746,
+    "pool_price_in_quote": 53.77271292217969,
     "quote_price_usd": 0.99997377,
-    "gap_bps": 40.34668610915789,
-    "virtual_in_range_depth_usd": 1631376.7437756066,
-    "quote_feed_age_minutes": 986.85
+    "gap_bps": 73.30507004865926,
+    "virtual_in_range_depth_usd": 1629724.8410401884,
+    "quote_feed_age_minutes": 1046.8666666666666
    },
-   "pool_price_usd": 53.88036379286482,
-   "gap_bps": 40.35,
+   "pool_price_usd": 53.771302463919746,
+   "gap_bps": 73.31,
    "pool_liquidity": "111125750590809119",
    "other_pools": [],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "NBIS",
@@ -1581,7 +1581,7 @@
    "flags": [],
    "chainlink_price_usd": 87.61368023,
    "chainlink_updated_at": "2026-12-31T08:08:29.000Z",
-   "feed_age_minutes": 26.9,
+   "feed_age_minutes": 86.9,
    "ui_multiplier": 1,
    "main_pool": {
     "pool_id": "0x7c2f9ce1214ba9baf56d1b6a1fc640c1b63e9a711172c0c7d10e5a9c4a3d4f0c",
@@ -1592,29 +1592,29 @@
     "hook": "(none)",
     "flags": [],
     "pool_liquidity": "23950914898254662",
-    "pool_tick": 231511,
+    "pool_tick": 231524,
     "tvl_usd_at_discovery": 108410.37,
-    "pool_price_usd": 88.31903317853201,
-    "pool_price_in_quote": 88.32134984753851,
+    "pool_price_usd": 88.20510232977247,
+    "pool_price_in_quote": 88.20741601029442,
     "quote_price_usd": 0.99997377,
-    "gap_bps": 80.50717041908808,
-    "virtual_in_range_depth_usd": 450166.9017119184,
-    "quote_feed_age_minutes": 986.85
+    "gap_bps": 67.5033965266491,
+    "virtual_in_range_depth_usd": 449876.45215495024,
+    "quote_feed_age_minutes": 1046.8666666666666
    },
-   "pool_price_usd": 88.31903317853201,
-   "gap_bps": 80.51,
+   "pool_price_usd": 88.20510232977247,
+   "gap_bps": 67.5,
    "pool_liquidity": "23950914898254662",
    "other_pools": [],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "ANT",
    "token": "0xbbB6c29bCc3a1028A2B54310DF73F4F7A3bcB373",
    "feed": "0x2CE18e8D24018b6d25FD8d920FB4A9915f3a233f",
    "flags": [],
-   "chainlink_price_usd": 154.11242642,
-   "chainlink_updated_at": "2026-12-31T08:09:40.000Z",
-   "feed_age_minutes": 25.7,
+   "chainlink_price_usd": 153.2505,
+   "chainlink_updated_at": "2026-12-31T09:19:11.000Z",
+   "feed_age_minutes": 16.2,
    "ui_multiplier": 1,
    "main_pool": {
     "pool_id": "0x2f7a8107d478db53f870fbd973b95cf7ad6baeb7ed5d9bf3a04927e1700d7988",
@@ -1624,30 +1624,30 @@
     "fee_setting": "2500",
     "hook": "(none)",
     "flags": [],
-    "pool_liquidity": "13367447344246883",
-    "pool_tick": 225945,
+    "pool_liquidity": "13288312648213460",
+    "pool_tick": 225992,
     "tvl_usd_at_discovery": 386869.3,
-    "pool_price_usd": 154.08819385789496,
-    "pool_price_in_quote": 154.0922356972373,
+    "pool_price_usd": 153.36803168281452,
+    "pool_price_in_quote": 153.37205463180752,
     "quote_price_usd": 0.99997377,
-    "gap_bps": -1.5723950798741178,
-    "virtual_in_range_depth_usd": 331861.95261641394,
-    "quote_feed_age_minutes": 986.85
+    "gap_bps": 7.669252812521321,
+    "virtual_in_range_depth_usd": 329125.5208795605,
+    "quote_feed_age_minutes": 1046.8666666666666
    },
-   "pool_price_usd": 154.08819385789496,
-   "gap_bps": -1.57,
-   "pool_liquidity": "13367447344246883",
+   "pool_price_usd": 153.36803168281452,
+   "gap_bps": 7.67,
+   "pool_liquidity": "13288312648213460",
    "other_pools": [],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   },
   {
    "symbol": "SLV",
    "token": "0x411eFb0E7f985935DAec3D4C3ebaEa0d0AD7D89f",
    "feed": "0x209b73908e92Ae021826eD79609845451Ecba2ce",
    "flags": [],
-   "chainlink_price_usd": 38.18490628,
-   "chainlink_updated_at": "2026-12-31T07:02:49.000Z",
-   "feed_age_minutes": 92.5,
+   "chainlink_price_usd": 37.98657038,
+   "chainlink_updated_at": "2026-12-31T08:52:21.000Z",
+   "feed_age_minutes": 43,
    "ui_multiplier": 1,
    "main_pool": {
     "pool_id": "0xd370de962c3bba6c699ccd1119eca00d7e536fef095012e5a7a50903d37e10d0",
@@ -1663,15 +1663,15 @@
     "pool_price_usd": 38.04707172405042,
     "pool_price_in_quote": 38.0480697249193,
     "quote_price_usd": 0.99997377,
-    "gap_bps": -36.0966071093317,
+    "gap_bps": 15.927035119303438,
     "virtual_in_range_depth_usd": 98215.08461703848,
-    "quote_feed_age_minutes": 986.85
+    "quote_feed_age_minutes": 1046.8666666666666
    },
    "pool_price_usd": 38.04707172405042,
-   "gap_bps": -36.1,
+   "gap_bps": 15.93,
    "pool_liquidity": "7961470253308329",
    "other_pools": [],
-   "snapshot_at": "2026-12-31T08:35:21.000Z"
+   "snapshot_at": "2026-12-31T09:35:22.000Z"
   }
  ]
 }
